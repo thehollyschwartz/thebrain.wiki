@@ -1,1 +1,3 @@
-# html brain activity
+### 🧠 css brain activity
+### 🧠 html brain activity
+### 🧠 javascript brain activity
