@@ -2,6 +2,7 @@
 ### html
 - [audio](https://github.com/thehollyschwartz/thebrain/wiki/audio)
 - [image](https://github.com/thehollyschwartz/thebrain/wiki/image)
+- [init](https://github.com/thehollyschwartz/thebrain/wiki/init)
 - [list](https://github.com/thehollyschwartz/thebrain/wiki/list)
 - [table](https://github.com/thehollyschwartz/thebrain/wiki/table)
 - [text](https://github.com/thehollyschwartz/thebrain/wiki/text)
