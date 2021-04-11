@@ -1,6 +1,9 @@
 ### 1. Doctype
-### 1. Doctype
-### 1. Doctype
+### 2. Improved Accessibility
+### 3. Cleaner Code
+### 3. Cleaner Code
+### 3. Cleaner Code
+### 3. Cleaner Code
 - Doctype.
   - Simple and short.
 - Improved Accessibility.
