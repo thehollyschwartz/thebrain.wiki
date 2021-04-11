@@ -1,4 +1,4 @@
-##### ordered/numbered
+#### ordered/numbered
 ```html
 <ol>
   <li>Apple</li> 
@@ -7,7 +7,7 @@
   <li>Kiwi</li>
 </ol> 
 ```
-##### unordered/bullet
+#### unordered/bullet
 ```html
 <ul>
   <li>Apple</li> 
@@ -16,7 +16,7 @@
   <li>Kiwi</li>
 </ul> 
 ```
-##### definition
+#### definition
 ```html
 <dl>
   <dt>Fruit:</dt>
