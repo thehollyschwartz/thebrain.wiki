@@ -1,4 +1,4 @@
-## headers
+##### headers
 ```html
 <h1></h1> 
 <h2></h2>                                                            
@@ -7,13 +7,13 @@
 <h5></h5>
 <h6></h6> 
 ```
-## bold
+##### bold
 ```html
 <b></b>
 <!-- indicates significant importance -->
 <strong></strong>  
 ```
-## italic
+##### italic
 ```html
 <i></i>
 <!-- indicates emphasis that subtly changes the meaning of a sentence -->
@@ -23,30 +23,30 @@
 <!-- indicates a defining instance of a new term -->
 <dfn></dfn>
 ```
-## underline
+##### underline
 ```html
 <ins></ins> 
 ```
-## strikethrough
+##### strikethrough
 ```html
 <!-- indicates something is no longer accurate or relevant -->
 <s></s> 
 <!-- shows content that has been deleted from the document  -->
 <del></del>
 ```
-## superscript/subscript
+##### superscript/subscript
 ```html
 <sup></sup> 
 <sub></sub>
 ```
-## break
+##### break
 ```html
 <!-- line break, starts the text after it on a new line -->
 <br/> 
 <!-- creates a horizontal line between elements  -->
 <hr/> 
 ```
-## quotes/abbreviations
+##### quotes/abbreviations
 ```html
 <!-- block quote indentation for longer quotes -->
 <blockquote></blockquote>
@@ -55,7 +55,7 @@
 <!-- indicates an abbreviation -->
 <abbr title=“full name”>abbreviation</abbr> 
 ```
-## contact
+##### contact
 ```html
 <!-- holds the contact details for the author of the page -->
 <address></address>                                
