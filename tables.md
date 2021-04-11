@@ -1,5 +1,3 @@
-
-## <sub>tables</sub>
 |<sub>property</sub>|<sub>action</sub>|
 | :-: | :- |
 |<sub>table</sub>|<sub>representation of information in a grid format (_**EX: TV Schedules, Financial Reports, etc.**_)</sub>|
