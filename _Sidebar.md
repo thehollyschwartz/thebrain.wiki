@@ -1,6 +1,7 @@
 ### css
 ### html
 - [audio](https://github.com/thehollyschwartz/thebrain/wiki/audio)
+- [benefit](https://github.com/thehollyschwartz/thebrain/wiki/benefit)
 - [image](https://github.com/thehollyschwartz/thebrain/wiki/image)
 - [init](https://github.com/thehollyschwartz/thebrain/wiki/init)
 - [list](https://github.com/thehollyschwartz/thebrain/wiki/list)
